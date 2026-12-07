@@ -1,0 +1,510 @@
+/* Scene direction and component structure, kept separate from the legacy theme. */
+
+/* All photography uses a deliberate frame. Never size an image against the
+   height of a figure that also includes a caption. */
+.food-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  min-height: 0;
+}
+.food-card:last-child img {
+  height: auto !important;
+  min-height: 0;
+  aspect-ratio: 4 / 3;
+  align-self: start;
+}
+.split figure img {
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.kids-band figure { align-self: center; }
+
+/* Character-led cover. The portal is decorative; the illustration is a real
+   transparent asset and maintains its intrinsic proportions. */
+.hero-layout { grid-template-columns: .9fr 1.1fr; padding-top: 58px; padding-bottom: 48px; }
+.hero-copy { z-index: 4; }
+.hero-universe {
+  position: relative;
+  min-width: 0;
+  height: 650px;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+}
+.hero-team {
+  position: relative;
+  z-index: 2;
+  width: 115%;
+  max-width: 690px;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(14px 20px 12px #0008);
+  animation: heroes-arrive 1100ms var(--ease-out) both;
+}
+.orbit-word {
+  position: absolute;
+  top: 6%;
+  left: 0;
+  right: 0;
+  font-family: Bangers, cursive;
+  font-size: clamp(75px, 9vw, 130px);
+  line-height: .85;
+  text-align: center;
+  color: transparent;
+  -webkit-text-stroke: 1px #ffcf2855;
+  transform: rotate(-9deg);
+  z-index: -1;
+}
+.portal-orbit {
+  position: absolute;
+  width: 92%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  z-index: -1;
+  border: 2px dashed #ffcf2860;
+  transform: rotate(-20deg);
+}
+.orbit-one { animation: portal-turn 30s linear 2; }
+.orbit-two { width: 78%; border: 18px solid #e3382c; opacity: .85; }
+.energy-rays {
+  position: absolute;
+  width: 125%;
+  aspect-ratio: 1;
+  background: repeating-conic-gradient(from 12deg, transparent 0deg 13deg, #ffcf2812 13deg 15deg, transparent 15deg 27deg);
+  mask-image: radial-gradient(circle, #000 30%, transparent 70%);
+  z-index: -2;
+  animation: energy-enter 1500ms var(--ease-out) both;
+}
+.speech-balloon {
+  position: absolute;
+  top: 5%;
+  right: -10px;
+  z-index: 3;
+  padding: 16px 22px;
+  font-family: Bangers, cursive;
+  font-size: 26px;
+  line-height: 1.05;
+  color: var(--ink);
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  transform: rotate(9deg);
+  box-shadow: 4px 5px 0 #000;
+  animation: balloon-enter 800ms var(--ease-out) 350ms both;
+}
+.speech-balloon::after {
+  content: '';
+  position: absolute;
+  left: 20px;
+  bottom: -15px;
+  width: 17px;
+  height: 22px;
+  background: var(--paper);
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+.hero-universe .price-sticker { bottom: 12%; right: -12px; z-index: 5; }
+.art-caption { position: absolute; bottom: -12px; left: 20px; right: 20px; text-align: center; font-size: 8px; letter-spacing: .16em; color: #ccc8ba; }
+
+/* Experience: a comic spread with three accessible, keyboard-driven chapters. */
+.experience-section {
+  position: relative;
+  padding: 90px 0 0;
+  background: var(--red);
+  color: var(--paper);
+  border-block: 4px solid var(--ink);
+  overflow: clip;
+}
+.experience-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#11151e50 1px, transparent 1px);
+  background-size: 7px 7px;
+  mask-image: linear-gradient(120deg, transparent 25%, #000);
+  pointer-events: none;
+}
+.experience-section .wrap { position: relative; }
+.experience-heading { display: flex; align-items: end; justify-content: space-between; gap: 40px; margin-bottom: 48px; }
+.experience-heading h2 { font-size: clamp(48px, 6vw, 82px); line-height: .98; transform: rotate(-2deg); text-shadow: 4px 5px 0 var(--ink); }
+.experience-heading h2 span { color: var(--yellow); }
+.experience-heading > p { max-width: 330px; font-size: 17px; line-height: 1.7; font-weight: 500; margin: 0 0 4px; }
+.experience-board { display: grid; grid-template-columns: 1.12fr 1fr; border: 4px solid var(--ink); background: var(--ink); box-shadow: 9px 10px 0 #11151e70; }
+.experience-screen { position: relative; min-width: 0; overflow: hidden; border-right: 4px solid var(--ink); background: #090b12; display: grid; align-items: center; }
+.experience-screen img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+.screen-caption { position: absolute; left: 18px; bottom: 18px; right: 18px; width: fit-content; max-width: calc(100% - 36px); background: var(--yellow); color: var(--ink); padding: 8px 12px; font-size: 10px; font-weight: 800; letter-spacing: .06em; border: 2px solid var(--ink); transform: rotate(-2deg); }
+.screen-corner { position: absolute; top: 18px; left: 18px; background: var(--red); color: var(--paper); border: 2px solid var(--ink); padding: 9px 11px; font-size: 12px; font-weight: 800; line-height: 1; }
+.experience-story { padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-width: 0; }
+.chapter-tabs { display: flex; border-bottom: 1px solid #ffffff40; gap: 16px; }
+.chapter-tabs button { background: none; border: 0; border-bottom: 3px solid transparent; border-radius: 0; color: #d5d2c7; font: 700 12px Barlow, sans-serif; padding: 10px 0 13px; cursor: pointer; min-height: 44px; }
+.chapter-tabs button[aria-selected='true'] { color: var(--yellow); border-bottom-color: var(--yellow); }
+.chapter-panel { position: relative; padding-top: 14px; }
+.chapter-panel h3 { font-size: clamp(35px, 3.5vw, 52px); line-height: 1.02; color: var(--paper); position: relative; z-index: 1; }
+.chapter-panel p { font-size: 16px; color: #dad6ca; line-height: 1.65; margin: 20px 0 0; }
+.chapter-panel .chapter-note { font-size: 12px; color: #b8b3a5; margin-top: 18px; }
+.chapter-sound { position: absolute; top: -18px; right: -4px; font-family: Bangers, cursive; font-size: 70px; line-height: 1; color: #ffcf2820; transform: rotate(12deg); }
+.experience-story > .btn { align-self: flex-start; font-size: 12px; padding-inline: 14px; }
+.experience-strip { display: flex; align-items: center; justify-content: space-between; gap: 14px; font-size: 12px; font-weight: 800; letter-spacing: .12em; padding: 28px 0; }
+.experience-strip span[aria-hidden] { font-size: 25px; color: var(--yellow); }
+
+/* The booking form is an access pass with explicit, complete field structure. */
+#reserva.reservation-section { background: var(--navy); color: var(--paper); position: relative; }
+#reserva .sec-head { max-width: 900px; }
+#reserva .sec-head h2 { color: var(--yellow); font-size: clamp(40px, 5vw, 68px); }
+#reserva .sec-head > p { color: #d0cbbd; }
+#reserva .book-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .9fr); align-items: start; gap: 38px; }
+#bookForm.book {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 22px;
+  row-gap: 22px;
+  padding: 32px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-top: 8px solid var(--yellow);
+  border-radius: 0;
+  box-shadow: 9px 10px 0 #0008;
+  position: relative;
+}
+.ticket-heading { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 20px; align-items: center; padding-bottom: 22px; border-bottom: 1px dashed #8c8270; }
+.ticket-heading span { font-size: 10px; font-weight: 800; letter-spacing: .14em; }
+.ticket-heading h3 { font-size: 37px; line-height: 1.05; margin-top: 10px; }
+.ticket-heading svg { flex-shrink: 0; }
+.booking-intro { grid-column: 1 / -1; font-size: 14px; color: #555345; margin: -4px 0 0; }
+#bookForm .field { display: flex; flex-direction: column; gap: 9px; min-width: 0; grid-column: auto; }
+#bookForm .field.full { grid-column: 1 / -1; }
+#bookForm .field label { font-size: 13px; line-height: 1.4; font-weight: 700; display: block; }
+#bookForm .field input, #bookForm .field select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 52px;
+  padding: 12px 13px;
+  border: 1px solid #b3a88f;
+  border-radius: 5px;
+  background: #fffcf7;
+  font: 500 16px / 1.4 Barlow, sans-serif;
+  color: var(--ink);
+  box-sizing: border-box;
+}
+#bookForm .field input::placeholder { color: #6b6559; opacity: 1; }
+#bookForm .field input:focus, #bookForm .field select:focus { outline: 3px solid #ffcf2866; outline-offset: 1px; border-color: #65521c; }
+#bookForm .stepper { display: grid; grid-template-columns: 48px minmax(0, 1fr) 48px; gap: 0; }
+#bookForm .stepper button { width: 100%; min-height: 52px; border: 1px solid #b3a88f; border-radius: 5px 0 0 5px; background: #eee6d3; font: 700 23px Barlow, sans-serif; }
+#bookForm .stepper button:last-child { border-radius: 0 5px 5px 0; }
+#bookForm .stepper input { border-inline: 0; appearance: textfield; text-align: center; border-radius: 0; }
+#bookForm .stepper input::-webkit-inner-spin-button, #bookForm .stepper input::-webkit-outer-spin-button { appearance: none; margin: 0; }
+#bookForm > .btn { grid-column: 1 / -1; background: var(--yellow); color: var(--ink); border: 2px solid var(--ink); border-radius: 3px; min-height: 58px; font-size: 13px; margin-top: 0; order: 3; }
+.booking-recap { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 5px; padding: 17px 0 0; border-top: 1px dashed #8c8270; order: 2; }
+.booking-recap > span:first-child { font-size: 9px; letter-spacing: .13em; font-weight: 800; color: #6b6559; }
+.booking-recap strong { font-size: 15px; }
+#booking-when { color: #555345; font-size: 13px; }
+#bookForm .form-hint { grid-column: 1 / -1; margin: -6px 0 0; order: 4; line-height: 1.6; font-size: 12px; color: #555345; }
+#reserva .visit-card { background: transparent; color: var(--paper); border: 0; box-shadow: none; border-radius: 0; padding: 0; min-width: 0; }
+.visit-illustration { position: relative; min-height: 280px; overflow: hidden; border-bottom: 3px solid var(--yellow); margin-bottom: 28px; }
+.visit-illustration::before { content: ''; position: absolute; width: 270px; height: 270px; border-radius: 50%; background: var(--red); right: -20px; bottom: -100px; }
+.visit-illustration img { position: absolute; width: 240px; height: 310px; object-fit: contain; right: -32px; bottom: -40px; transform: rotate(-8deg); }
+.visit-illustration > span { position: relative; display: block; font: 400 38px / 1 Bangers, cursive; color: var(--yellow); padding-top: 32px; max-width: 210px; text-shadow: 3px 3px 0 var(--ink); }
+#reserva .visit-card h3 { color: var(--paper); }
+#reserva .visit-row { border-color: #ffffff26; padding-block: 17px; }
+#reserva .visit-row span { color: #d0cbbd; display: block; margin-top: 4px; font-size: 14px; }
+#reserva .visit-row strong { font-size: 13px; }
+#reserva .visit-row svg { stroke: var(--yellow); }
+#reserva .visit-card > .btn { color: var(--paper); border: 1px solid #ffffff70; box-shadow: none; background: transparent; font-size: 13px; }
+
+@keyframes heroes-arrive { from { opacity: 0; transform: translate3d(0, 70px, 0) scale(.94); } to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); } }
+@keyframes energy-enter { from { opacity: 0; transform: rotate(-25deg) scale(.92); } to { opacity: 1; transform: rotate(0) scale(1); } }
+@keyframes portal-turn { to { transform: rotate(340deg); } }
+@keyframes balloon-enter { from { opacity: 0; transform: rotate(14deg) scale(.9); } to { opacity: 1; transform: rotate(9deg) scale(1); } }
+
+@media (hover: hover) and (pointer: fine) {
+  .chapter-tabs button:hover { color: var(--yellow); }
+  #bookForm .stepper button:hover { background: var(--yellow); }
+  #bookForm > .btn:hover { background: #ffdf65; }
+}
+@media (max-width: 1100px) {
+  .hero-universe { height: 570px; }
+  .hero-team { width: 120%; }
+  .hero-universe .price-sticker { right: -8px; bottom: 10%; }
+  .speech-balloon { font-size: 22px; padding: 14px 18px; right: -14px; }
+  .experience-story { padding: 25px; }
+  .chapter-tabs { gap: 12px; }
+  .chapter-tabs button { font-size: 11px; }
+}
+@media (max-width: 960px) {
+  .hero-layout { gap: 12px; grid-template-columns: 1fr 1fr; }
+  .hero-universe { height: 560px; }
+  .hero-team { width: 135%; max-width: none; }
+  .hero-universe .price-sticker { bottom: 6%; }
+  .speech-balloon { right: -5px; top: 4%; font-size: 20px; }
+  .experience-heading { align-items: start; }
+  .experience-heading > p { max-width: 255px; font-size: 15px; }
+  .experience-board { grid-template-columns: 1fr; }
+  .experience-screen { border-right: 0; border-bottom: 4px solid var(--ink); }
+  .experience-screen img { aspect-ratio: 16 / 9; }
+  .experience-story { display: grid; grid-template-columns: 1fr; padding: 35px; }
+  .chapter-panel { max-width: 620px; min-height: 235px; }
+  .chapter-panel h3 { font-size: 48px; }
+  .chapter-sound { right: 15px; font-size: 90px; }
+  #reserva .book-grid { grid-template-columns: minmax(0, 1fr) 270px; gap: 25px; }
+  #bookForm.book { padding: 25px; gap: 20px 16px; }
+  #bookForm .field { grid-column: 1 / -1; }
+  .ticket-heading h3 { font-size: 32px; }
+  .ticket-heading svg { width: 44px; }
+  .visit-illustration > span { font-size: 32px; }
+  .visit-illustration img { width: 210px; right: -45px; }
+}
+@media (max-width: 760px) {
+  .hero-layout { grid-template-columns: 1fr; padding-top: 38px; padding-bottom: 25px; gap: 0; }
+  .hero h1 { font-size: clamp(64px, 14vw, 86px); }
+  .hero-universe { height: 570px; margin-top: 5px; width: 100%; max-width: 510px; justify-self: center; }
+  .hero-team { width: 112%; max-width: 560px; }
+  .orbit-word { font-size: 90px; top: 12%; }
+  .speech-balloon { top: 4%; right: 0; font-size: 24px; }
+  .hero-universe .price-sticker { right: 0; bottom: 8%; }
+  .art-caption { bottom: -3px; }
+  .hero-bottom { margin-top: 0; }
+  .experience-section { padding-top: 60px; }
+  .experience-heading { flex-direction: column; gap: 24px; margin-bottom: 32px; }
+  .experience-heading h2 { font-size: 60px; }
+  .experience-heading > p { max-width: 100%; font-size: 16px; }
+  .experience-board { box-shadow: 5px 6px 0 #11151e70; border-width: 3px; }
+  .experience-screen img { aspect-ratio: 4 / 3; }
+  .screen-caption { left: 12px; bottom: 12px; font-size: 8px; }
+  .experience-story { padding: 24px 20px; gap: 20px; }
+  .chapter-tabs { gap: 16px; }
+  .chapter-tabs button { font-size: 11px; flex: 1; text-align: left; }
+  .chapter-panel { min-height: 300px; }
+  .chapter-panel h3 { font-size: 41px; }
+  .chapter-panel p { font-size: 15px; }
+  .chapter-panel .chapter-note { font-size: 12px; }
+  .chapter-sound { font-size: 65px; right: 0; }
+  .experience-story > .btn { font-size: 10px; width: 100%; }
+  .experience-strip { padding-block: 23px; font-size: 8px; letter-spacing: .03em; gap: 8px; }
+  .experience-strip span[aria-hidden] { font-size: 15px; }
+  #reserva .book-grid { grid-template-columns: minmax(0, 1fr); gap: 45px; }
+  #bookForm.book { padding: 25px 20px; column-gap: 15px; row-gap: 22px; }
+  #bookForm .field { grid-column: 1 / -1; }
+  #bookForm .field:has(#f-adults), #bookForm .field:has(#f-kids) { grid-column: auto; }
+  #bookForm .stepper { grid-template-columns: 35px minmax(0, 1fr) 35px; }
+  .ticket-heading h3 { font-size: 31px; }
+  .ticket-heading span { font-size: 8px; }
+  .ticket-heading svg { width: 39px; }
+  #reserva .visit-card { max-width: 480px; width: 100%; justify-self: center; }
+  .visit-illustration { min-height: 270px; }
+  .visit-illustration > span { font-size: 42px; }
+  .visit-illustration img { width: 255px; right: -20px; }
+  .food-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .food-card img { height: auto; aspect-ratio: 16 / 10; }
+  .food-card:last-child img { height: auto !important; aspect-ratio: 16 / 10; }
+  .food-card h3 { font-size: 30px; }
+  .food-card p { font-size: 15px; }
+  .food-card .fc-body { padding: 22px; }
+}
+@media (max-width: 380px) {
+  .hero-universe { height: 480px; }
+  .speech-balloon { font-size: 20px; padding: 12px; }
+  .hero-universe .price-sticker { width: 125px; }
+  .experience-heading h2 { font-size: 52px; }
+  .chapter-panel h3 { font-size: 35px; }
+  .chapter-tabs { gap: 10px; }
+  #bookForm .field:has(#f-adults), #bookForm .field:has(#f-kids) { grid-column: 1 / -1; }
+  #bookForm .stepper { grid-template-columns: 48px minmax(0, 1fr) 48px; }
+  .ticket-heading h3 { font-size: 27px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-team, .portal-orbit, .energy-rays, .speech-balloon { animation: none; }
+  .hero-team { transform: none; }
+}
+
+/* Independent character layers: entrance on the wrapper, idle movement on the
+   image. Keeping those transforms separate avoids jumps when pausing. */
+.character {
+  position: absolute;
+  min-width: 0;
+  pointer-events: none;
+  animation: character-enter 1000ms var(--ease-out) both;
+}
+.character img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  filter: drop-shadow(10px 14px 8px #0008);
+  transform-origin: center;
+}
+.character-batman { left: 10%; top: 17%; width: 76%; height: 83%; z-index: 1; animation-delay: 120ms; }
+.character-batman img { animation: batman-breathe 6500ms ease-in-out 1200ms infinite; }
+.character-spider { left: -18%; top: -3%; width: 72%; height: 77%; z-index: 3; animation-delay: 40ms; }
+.character-spider img { transform-origin: 60% 5%; animation: spider-swing 4800ms ease-in-out 1100ms infinite; }
+.character-iron { right: -18%; top: 9%; width: 68%; height: 79%; z-index: 2; animation-delay: 220ms; }
+.character-iron img { animation: iron-hover 3400ms ease-in-out 1300ms infinite; }
+.web-strand { display: none; }
+.hero-universe .speech-balloon { top: auto; bottom: 18%; right: auto; left: -5%; font-size: 21px; padding: 14px 18px; z-index: 4; }
+.hero-universe .price-sticker { bottom: 4%; right: -5%; }
+.motion-toggle {
+  position: absolute;
+  bottom: 8px;
+  left: 5px;
+  z-index: 7;
+  min-height: 36px;
+  padding: 7px 10px;
+  border: 1px solid #ffffff65;
+  border-radius: 3px;
+  background: #11151ee8;
+  color: var(--paper);
+  font: 600 10px Barlow, sans-serif;
+  cursor: pointer;
+}
+.hero-universe .art-caption { bottom: -18px; font-size: 7px; letter-spacing: .07em; }
+.hero-universe.motion-paused *, .hero-universe.motion-offscreen * { animation-play-state: paused !important; }
+.visit-illustration img { right: -12px; bottom: -10px; transform: rotate(-3deg); }
+@keyframes character-enter {
+  from { opacity: 0; transform: translate3d(0, 65px, 0) scale(.94); }
+  to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+@keyframes spider-swing {
+  0%, 100% { transform: rotate(-5deg) translate3d(-4px, 0, 0); }
+  50% { transform: rotate(5deg) translate3d(8px, -18px, 0); }
+}
+@keyframes iron-hover {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-2deg); }
+  50% { transform: translate3d(-5px, -26px, 0) rotate(1deg); }
+}
+@keyframes batman-breathe {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-1deg); }
+  50% { transform: translate3d(0, -9px, 0) rotate(1deg); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .motion-toggle:hover { border-color: var(--yellow); color: var(--yellow); }
+}
+@media (max-width: 960px) {
+  .character-batman { left: 3%; width: 87%; }
+  .character-spider { left: -28%; width: 85%; }
+  .character-iron { right: -27%; width: 78%; }
+  .hero-universe .speech-balloon { font-size: 18px; bottom: 19%; left: -8%; }
+}
+@media (max-width: 760px) {
+  .hero-universe { height: 530px; margin-top: 30px; }
+  .character-batman { left: 8%; top: 17%; width: 80%; height: 83%; }
+  .character-spider { left: -3%; top: -3%; width: 65%; height: 73%; }
+  .character-iron { right: -4%; top: 6%; width: 60%; height: 80%; }
+  .hero-universe .speech-balloon { font-size: 17px; bottom: 21%; left: -3%; padding: 12px 14px; }
+  .hero-universe .price-sticker { right: -2%; bottom: 3%; }
+  .hero-universe .art-caption { bottom: -17px; font-size: 6px; }
+  .motion-toggle { bottom: 5px; left: 0; font-size: 9px; }
+}
+@media (max-width: 380px) {
+  .hero-universe { height: 460px; }
+  .hero-universe .speech-balloon { font-size: 16px; bottom: 23%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .character, .character img { animation: none; transform: none; }
+  .web-strand { display: none; }
+}
+
+/* A single choreographed arrival, followed by quiet idle movement. All the
+   travelling layers stay inside the cover so they cannot obstruct the form. */
+.spider-rig { position: relative; width: 100%; aspect-ratio: 474 / 385; }
+.character-spider { display: grid; place-items: center; }
+.character-spider .spider-rig img { animation: none; }
+.character-spider .spider-rig { transform-origin: 78% -35%; }
+.hero-universe.cinematic .character-spider .spider-rig { animation: spider-swing 4800ms ease-in-out 2750ms infinite; }
+.hero-universe.cinematic .character-spider { animation: spider-web-entry 2600ms var(--ease-out) 150ms both; }
+.hero-universe.cinematic .character-iron { z-index: 6; animation: iron-fly-entry 3600ms var(--ease-in-out) 450ms both; }
+.character-iron img { animation: none; }
+.hero-universe.cinematic .character-iron img { animation: iron-hover 3400ms ease-in-out 4050ms infinite; }
+.hero-universe.cinematic .character-batman { animation-duration: 1400ms; animation-delay: 600ms; }
+.cinematic .web-strand {
+  display: block;
+  position: absolute;
+  top: -110vh;
+  left: 78%;
+  width: 2px;
+  height: 110vh;
+  background: #d4d4db;
+  pointer-events: none;
+  opacity: .85;
+}
+.character-iron::after {
+  content: '';
+  position: absolute;
+  left: 55%;
+  bottom: 1%;
+  width: 10px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(#dffaff, #4ec6ff80, transparent);
+  transform-origin: center top;
+  opacity: 0;
+  z-index: -1;
+}
+.cinematic .character-iron::after { animation: thruster-trail 3600ms ease 450ms both; }
+.hero-universe.motion-loading * { animation-play-state: paused !important; }
+.motion-replay {
+  position: absolute;
+  left: 132px;
+  bottom: 8px;
+  z-index: 7;
+  min-height: 36px;
+  border: 1px solid #ffffff65;
+  border-radius: 3px;
+  padding: 7px 10px;
+  background: #11151ee8;
+  color: var(--paper);
+  font: 600 10px Barlow, sans-serif;
+  cursor: pointer;
+}
+.motion-replay:disabled { opacity: .5; cursor: default; }
+@keyframes spider-web-entry {
+  0% { opacity: 1; transform: translate3d(-12vw, -120vh, 0) rotate(24deg); }
+  48% { transform: translate3d(4vw, 40px, 0) rotate(-16deg); }
+  72% { transform: translate3d(-20px, -24px, 0) rotate(7deg); }
+  88% { transform: translate3d(7px, 8px, 0) rotate(-3deg); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) rotate(0); }
+}
+@keyframes iron-fly-entry {
+  0% { opacity: 0; transform: translate3d(-105vw, 35vh, 0) rotate(-65deg) scale(.65); }
+  12% { opacity: 1; }
+  37% { transform: translate3d(-48vw, -18vh, 0) rotate(-57deg) scale(.8); }
+  61% { transform: translate3d(20vw, -35vh, 0) rotate(18deg) scale(.7); }
+  80% { transform: translate3d(5vw, -12vh, 0) rotate(-10deg) scale(.94); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) rotate(0) scale(1); }
+}
+@keyframes thruster-trail {
+  0%, 100% { opacity: 0; transform: scaleY(.4); }
+  18%, 60% { opacity: .9; transform: scaleY(2.2); }
+  80% { opacity: .7; transform: scaleY(1); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .motion-replay:hover { color: var(--yellow); border-color: var(--yellow); }
+}
+@media (max-width: 760px) {
+  .motion-replay { left: 115px; bottom: 5px; font-size: 9px; }
+  .hero-universe.cinematic .character-iron { animation-name: iron-fly-entry-mobile; }
+  .character-iron::after { height: 50px; }
+}
+@keyframes iron-fly-entry-mobile {
+  0% { opacity: 0; transform: translate3d(-115vw, 15vh, 0) rotate(-65deg) scale(.7); }
+  12% { opacity: 1; }
+  37% { transform: translate3d(-55vw, -10vh, 0) rotate(-50deg) scale(.85); }
+  61% { transform: translate3d(25vw, -24vh, 0) rotate(15deg) scale(.75); }
+  80% { transform: translate3d(7vw, -9vh, 0) rotate(-8deg) scale(.94); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) rotate(0) scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-universe.cinematic .character, .hero-universe.cinematic .character img,
+  .character-spider .spider-rig, .cinematic .character-iron::after { animation: none; transform: none; }
+  .cinematic .web-strand { display: none; }
+  .motion-replay { display: none; }
+}

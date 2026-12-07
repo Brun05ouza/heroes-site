@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#11151e" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="icon" sizes="32x32" type="image/png" href="assets/favicon-32.png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <title>Heróis QG Teresópolis — Pizzaria Temática | Rodízio Completo</title>
+    <meta name="description" content="Modelo de site para a Heróis QG Teresópolis: pizzaria temática de heróis em Araras, Teresópolis. Rodízio de pizzas, buffet japonês, massas, sorvete e açaí, shows com personagens e espaço kids. Todos os dias, das 18h30 às 23h30." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="universe.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#rodizio">Pular para o conteúdo</a>
+
+    <header class="site">
+      <div class="wrap header-in">
+        <a class="brand" href="#topo" aria-label="Heróis QG Teresópolis, início">
+          <span class="brand-badge" aria-hidden="true">HQ</span>
+          <span>
+            <span class="brand-name">HERÓIS <em>QG</em></span><br />
+            <span class="brand-sub">Teresópolis · RJ</span>
+          </span>
+        </a>
+        <nav class="main" id="menu" aria-label="Navegação principal">
+          <a href="#rodizio">O Rodízio</a>
+          <a href="#experiencia">A Experiência</a>
+          <a href="#kids">Espaço Kids</a>
+          <a href="#duvidas">Dúvidas</a>
+          <a href="#reserva">Reserva</a>
+        </nav>
+        <a class="btn btn-wa btn-sm" href="https://wa.me/5521967230846?text=Oi!%20Quero%20fazer%20uma%20reserva%20no%20Her%C3%B3is%20QG%20Teres%C3%B3polis." target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
+          Reservar
+        </a>
+        <button class="menu-toggle" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button>
+      </div>
+    </header>
+
+    <main id="topo">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-dots" aria-hidden="true"></div>
+        <div class="wrap hero-layout">
+          <div class="hero-copy">
+            <h1 id="hero-title">A FOME É O<br><span class="villain">VILÃO.</span><br>A PIZZA, A<br><span class="solution">SOLUÇÃO!</span></h1>
+            <p class="lead">Seu próximo jantar tem uma missão: reunir a família, encarar um super rodízio e entrar no universo dos heróis.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-yellow" href="#reserva">QUERO ENTRAR PRO QG <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="#rodizio">Explorar o rodízio <span aria-hidden="true">↓</span></a>
+            </div>
+            <p class="hero-hours"><span class="status-dot" aria-hidden="true"></span> Todos os dias, das 18h30 às 23h30 <br><span class="hero-location">Araras · Teresópolis, RJ</span></p>
+          </div>
+          <div class="hero-universe" aria-label="Homem-Aranha, Batman e Homem de Ferro em uma cena ilustrada">
+            <div class="portal-orbit orbit-one" aria-hidden="true"></div>
+            <div class="portal-orbit orbit-two" aria-hidden="true"></div>
+            <div class="energy-rays" aria-hidden="true"></div>
+            <span class="orbit-word" aria-hidden="true">HERÓIS<br>REUNIDOS.</span>
+            <div class="character character-batman" data-character="batman"><img src="assets/batman.png" alt="Batman com sua capa preta ao vento" width="853" height="936" fetchpriority="high"></div>
+            <div class="character character-spider" data-character="spider"><div class="spider-rig"><span class="web-strand" aria-hidden="true"></span><img src="assets/spider-man.png" alt="Homem-Aranha se balançando em sua teia" width="474" height="385" fetchpriority="high"></div></div>
+            <div class="character character-iron" data-character="iron"><img src="assets/iron-man.png" alt="Homem de Ferro voando com seus propulsores acesos" width="2550" height="3300" fetchpriority="high"></div>
+            <span class="speech-balloon">A FOME NÃO<br>TEM CHANCE!</span>
+            <a class="price-sticker" href="#rodizio"><span>RODÍZIO COMPLETO</span><strong><small>R$</small>79,90</strong><span>POR PESSOA ↗</span></a>
+            <button class="motion-toggle" type="button" aria-pressed="false">Pausar animações</button>
+            <button class="motion-replay" type="button">Repetir entrada</button>
+            <span class="art-caption">ILUSTRAÇÕES TEMÁTICAS · CONSULTE A PROGRAMAÇÃO DOS SHOWS</span>
+          </div>
+        </div>
+        <div class="hero-bottom"><span>UMA NOITE. UM QG. MUITAS HISTÓRIAS.</span><a href="#rodizio" aria-label="Conhecer o rodízio">ROLE PARA A AVENTURA <span aria-hidden="true">↓</span></a></div>
+      </section>
+
+      <!-- HIGHLIGHTS -->
+      <div class="highlights" aria-label="Destaques">
+        <div class="wrap">
+          <div class="hl-item"><strong>Rodízio ilimitado</strong><span>pizzas salgadas e doces</span></div>
+          <div class="hl-item"><strong>Buffet japonês</strong><span>de segunda a sexta</span></div>
+          <div class="hl-item"><strong>Shows ao vivo</strong><span>personagens toda noite</span></div>
+          <div class="hl-item"><strong>Espaço kids</strong><span>com monitores</span></div>
+        </div>
+      </div>
+
+      <!-- RODÍZIO -->
+      <section class="block halftone" id="rodizio">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>AQUI, SEU SUPERPODER<br>É COMER À VONTADE.</h2>
+            <p>Nada de à la carte: aqui é rodízio completo, pra comer à vontade e repetir quantas vezes o apetite de herói aguentar.</p>
+          </div>
+          <div class="rodizio-grid">
+            <aside class="price-card reveal" aria-label="Valor do rodízio">
+              <h3>Rodízio completo</h3>
+              <div class="price-big"><small>R$</small> 79,90</div>
+              <p class="price-per">por pessoa · crianças até 4 anos não pagam · de 5 a 8 anos, meia</p>
+              <ul>
+                <li>Pizzas salgadas e doces no rodízio</li>
+                <li>Buffet japonês (segunda a sexta)</li>
+                <li>Massas, caldos e salgadinhos</li>
+                <li>Batata frita liberada</li>
+                <li>Sorvete e açaí self-service*</li>
+                <li>Shows com personagens ao vivo</li>
+              </ul>
+              <a class="btn btn-yellow" href="#reserva">Garantir minha mesa</a>
+              <p class="price-note">*Sorvete e açaí inclusos de segunda a quinta. De sexta a domingo, + R$ 10 por pessoa. Valores sujeitos a alteração em datas especiais.</p>
+            </aside>
+
+            <div class="food-grid">
+              <article class="food-card reveal">
+                <img src="assets/photo-2.jpg" alt="Pizza saindo do forno a lenha, com queijo derretido" loading="lazy" />
+                <div class="fc-body">
+                  <h3>Pizzas salgadas</h3>
+                  <p>Os sabores clássicos e os especiais da casa passando na mesa sem parar, do forno direto pra sua fatia.</p>
+                  <span class="fc-tag">No rodízio, toda noite</span>
+                </div>
+              </article>
+              <article class="food-card reveal">
+                <img src="assets/photo-3.jpg" alt="Buffet de comida japonesa com sushis, sashimis e hots variados" loading="lazy" />
+                <div class="fc-body">
+                  <h3>Buffet japonês</h3>
+                  <p>Sushis, sashimis e hots montados na hora, pra variar entre uma fatia e outra.</p>
+                  <span class="fc-tag">Segunda a sexta, incluso</span>
+                </div>
+              </article>
+              <article class="food-card reveal">
+                <img src="assets/photo-4.jpg" alt="Buffet de massas com molhos variados servidos em travessas" loading="lazy" />
+                <div class="fc-body">
+                  <h3>Massas, caldos e salgadinhos</h3>
+                  <p>Buffet quente completo com massas, caldos, salgadinhos e batata frita pra acompanhar.</p>
+                  <span class="fc-tag">Buffet liberado</span>
+                </div>
+              </article>
+              <article class="food-card reveal">
+                <img src="assets/photo-5.jpg" alt="Pizza doce de chocolate com morangos frescos" loading="lazy" />
+                <div class="fc-body">
+                  <h3>Pizzas doces</h3>
+                  <p>Chocolate com morango e outros sabores doces pra fechar a missão com chave de ouro.</p>
+                  <span class="fc-tag">No rodízio, toda noite</span>
+                </div>
+              </article>
+              <article class="food-card reveal" style="grid-column:1/-1">
+                <img src="assets/photo-6.jpg" alt="Bancada self-service de açaí e sorvete com frutas e acompanhamentos" loading="lazy" style="height:230px" />
+                <div class="fc-body">
+                  <h3>Sorvete e açaí self-service</h3>
+                  <p>Monte do seu jeito: açaí, sorvete, frutas e acompanhamentos à vontade na bancada de sobremesas.</p>
+                  <span class="fc-tag">Incluso de segunda a quinta · sex a dom + R$ 10</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience-section" id="experiencia" aria-labelledby="experience-title">
+        <div class="wrap">
+          <div class="experience-heading">
+            <h2 id="experience-title">O JANTAR É SÓ<br><span>O COMEÇO.</span></h2>
+            <p>Atravesse a porta. Deixe o mundo lá fora.<br>Aqui, sua família faz parte da aventura.</p>
+          </div>
+          <div class="experience-board">
+            <div class="experience-screen">
+              <img id="experience-image" src="assets/photo-7.jpg" alt="Cenários iluminados do salão temático Heróis QG" width="800" height="600" loading="lazy">
+              <span class="screen-caption" id="experience-caption">CENÁRIOS DO QG · TERESÓPOLIS</span>
+              <div class="screen-corner" aria-hidden="true">QG<br>LIVE</div>
+            </div>
+            <div class="experience-story">
+              <div class="chapter-tabs" role="tablist" aria-label="Explore a experiência">
+                <button type="button" id="tab-shows" role="tab" aria-selected="true" aria-controls="chapter-panel" data-chapter="shows">Os encontros</button>
+                <button type="button" id="tab-cenario" role="tab" aria-selected="false" aria-controls="chapter-panel" tabindex="-1" data-chapter="cenario">O universo</button>
+                <button type="button" id="tab-familia" role="tab" aria-selected="false" aria-controls="chapter-panel" tabindex="-1" data-chapter="familia">A sua turma</button>
+              </div>
+              <div id="chapter-panel" class="chapter-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-shows">
+                <span class="chapter-sound" aria-hidden="true">WOW!</span>
+                <h3 id="chapter-title">CARA A CARA<br>COM A AVENTURA.</h3>
+                <p id="chapter-copy">A próxima surpresa pode aparecer entre uma fatia e outra. Heróis e personagens circulam pelo salão e entram em cena nos shows ao vivo.</p>
+                <p class="chapter-note" id="chapter-note">Consulte a equipe para saber os personagens e a programação da sua visita.</p>
+              </div>
+              <a class="btn btn-yellow" href="#reserva">QUERO VIVER ESSA HISTÓRIA <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="experience-strip" aria-label="A experiência no QG"><span>PERSONAGENS AO VIVO</span><span aria-hidden="true">✦</span><span>CENÁRIOS TEMÁTICOS</span><span aria-hidden="true">✦</span><span>MEMÓRIAS EM FAMÍLIA</span></div>
+        </div>
+      </section>
+
+      <!-- KIDS -->
+      <section class="block kids-band" id="kids" style="padding:0">
+        <div class="wrap" style="padding-top:76px;padding-bottom:76px">
+          <div class="split">
+            <div class="reveal">
+              <h2 style="font-size:clamp(2.2rem,5vw,3.1rem)">PEQUENOS HERÓIS.<br>GRANDES AVENTURAS.</h2>
+              <p style="color:#c3cdf0;font-size:1.1rem">Enquanto os adultos aproveitam o rodízio, a criançada gasta energia na área kids com monitores acompanhando tudo. Tranquilidade pra mesa, diversão pra eles.</p>
+              <ul class="kids-list">
+                <li>Piscina de bolinhas</li>
+                <li>Escorrega e brinquedão</li>
+                <li>Parede de escalada</li>
+                <li>Simuladores e fliperamas</li>
+                <li>Air hockey</li>
+                <li>Pintura facial</li>
+              </ul>
+              <p class="kids-price">Acesso à área kids: <strong>R$ 10</strong> taxa única por criança</p>
+            </div>
+            <figure class="reveal" style="margin:0;border:3px solid var(--yellow);border-radius:18px;overflow:hidden;box-shadow:8px 8px 0 rgba(0,0,0,.45)">
+              <img src="assets/photo-8.jpg" alt="Área kids com piscina de bolinhas colorida e escorrega" loading="lazy" style="width:100%;height:100%;object-fit:cover;min-height:320px" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- FESTAS -->
+      <section class="block">
+        <div class="wrap">
+          <div class="party reveal">
+            <div>
+              <h2>Aniversário ou confraternização no QG?</h2>
+              <p>Comemore cercado de heróis: rodízio completo pro grupo, personagens na festa e a criançada solta na área kids. Chama no WhatsApp e a gente monta a sua missão.</p>
+            </div>
+            <a class="btn btn-yellow" href="https://wa.me/5521967230846?text=Oi!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20anivers%C3%A1rio%20%2F%20confraterniza%C3%A7%C3%A3o%20no%20Her%C3%B3is%20QG%20Teres%C3%B3polis." target="_blank" rel="noopener">Falar sobre minha festa</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESERVA -->
+      <section class="block reservation-section" id="reserva">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>SUA PRÓXIMA MISSÃO:<br>REUNIR A TURMA NO QG.</h2>
+            <p>A reserva não é obrigatória, mas é recomendada: o QG lota, principalmente nos fins de semana.</p>
+          </div>
+
+          <div class="book-grid">
+            <form class="book" id="bookForm">
+              <div class="ticket-heading"><div><span>HERÓIS QG · TERESÓPOLIS</span><h3>SEU PASSE PARA<br>UMA NOITE ÉPICA.</h3></div><svg viewBox="0 0 48 48" width="54" height="54" aria-hidden="true"><path d="M5 5h38v25L24 44 5 30Z" fill="#ffcf28"/><path d="m26 11-12 15h9l-2 12 14-19h-10Z" fill="#11151e"/></svg></div>
+              <p class="booking-intro">Monte sua equipe. A gente prepara a aventura.</p>
+              <div class="field full">
+                <label for="f-name">Nome do responsável</label>
+                <input id="f-name" type="text" required maxlength="100" placeholder="Como podemos chamar você?" autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="f-date">Dia da visita</label>
+                <input id="f-date" type="date" required />
+              </div>
+              <div class="field">
+                <label for="f-time">Horário de chegada</label>
+                <select id="f-time">
+                  <option value="18h30">18h30</option>
+                  <option value="19h00" selected>19h00</option>
+                  <option value="19h30">19h30</option>
+                  <option value="20h00">20h00</option>
+                  <option value="20h30">20h30</option>
+                  <option value="21h00">21h00</option>
+                  <option value="21h30">21h30</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-adults">Adultos</label>
+                <div class="stepper">
+                  <button type="button" data-step="-1" data-target="f-adults" aria-label="Diminuir adultos">−</button>
+                  <input id="f-adults" type="number" required value="2" min="1" max="40" inputmode="numeric" />
+                  <button type="button" data-step="1" data-target="f-adults" aria-label="Aumentar adultos">+</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="f-kids">Crianças</label>
+                <div class="stepper">
+                  <button type="button" data-step="-1" data-target="f-kids" aria-label="Diminuir crianças">−</button>
+                  <input id="f-kids" type="number" required value="0" min="0" max="30" inputmode="numeric" />
+                  <button type="button" data-step="1" data-target="f-kids" aria-label="Aumentar crianças">+</button>
+                </div>
+              </div>
+              <div class="field full">
+                <label for="f-occasion">Qual é a missão?</label>
+                <select id="f-occasion">
+                  <option value="">Curtir o rodízio</option>
+                  <option value="Aniversário">Aniversário</option>
+                  <option value="Confraternização">Confraternização</option>
+                  <option value="Encontro de família">Encontro de família</option>
+                  <option value="Outro">Outro</option>
+                </select>
+              </div>
+              <button class="btn btn-wa" type="submit">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
+                SOLICITAR MINHA RESERVA
+              </button>
+              <div class="booking-recap" aria-live="polite"><span>SUA EQUIPE</span><strong id="booking-team">2 adultos · sem crianças</strong><span id="booking-when"></span></div>
+              <p class="form-hint">Você vai para o WhatsApp com tudo preenchido. A equipe confirma a disponibilidade e a reserva na conversa.</p>
+            </form>
+
+            <aside class="visit-card" aria-label="Endereço e horários">
+              <div class="visit-illustration" aria-hidden="true"><img src="assets/batman.png" alt="" loading="lazy" width="853" height="936"><span>MISSÃO:<br>UMA NOITE<br>INESQUECÍVEL.</span></div>
+              <h3>Visite o QG</h3>
+              <div class="visit-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div><strong>Endereço</strong><span>R. Amazonas, 72 · Araras<br />Teresópolis · RJ · 25957-020</span></div>
+              </div>
+              <div class="visit-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                <div><strong>Horário</strong><span>Domingo a sábado<br />18h30 às 23h30</span></div>
+              </div>
+              <div class="visit-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="var(--red)"/></svg>
+                <div><strong>Instagram</strong><span>@heroisteresopolis</span></div>
+              </div>
+              <a class="btn btn-red" href="https://www.google.com/maps/search/?api=1&amp;query=Her%C3%B3is+QG+Teres%C3%B3polis+R.+Amazonas+72+Araras" target="_blank" rel="noopener">Como chegar</a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="block" id="duvidas">
+        <div class="wrap">
+          <div class="sec-head center reveal">
+            <h2>Dúvidas frequentes</h2>
+          </div>
+          <div class="faq">
+            <details class="faq-item reveal">
+              <summary>Preciso reservar ou posso só chegar?</summary>
+              <div class="faq-body">Pode só chegar, mas a reserva é recomendada: a casa tem lotação limitada e costuma encher, principalmente sexta, sábado e domingo. Reservando, sua mesa fica garantida.</div>
+            </details>
+            <details class="faq-item reveal">
+              <summary>O que está incluso no rodízio?</summary>
+              <div class="faq-body">Pizzas salgadas e doces à vontade, massas, caldos, salgadinhos e batata frita. O buffet japonês entra de segunda a sexta, e o sorvete e açaí self-service de segunda a quinta. De sexta a domingo, o sorvete e açaí saem por + R$ 10 por pessoa.</div>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Criança paga quanto?</summary>
+              <div class="faq-body">Até 4 anos, não paga o rodízio. De 5 a 8 anos, paga meia. O acesso à área kids é uma taxa única de R$ 10 por criança, com monitores no espaço.</div>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Vocês trabalham à la carte?</summary>
+              <div class="faq-body">Não. A Heróis QG funciona só no formato de rodízio completo, pra todo mundo aproveitar tudo que a casa oferece numa noite só.</div>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Dá pra fazer aniversário ou confraternização?</summary>
+              <div class="faq-body">Dá, e é um dos pontos fortes da casa: grupos comemoram com rodízio completo, personagens participando da festa e área kids liberada pra criançada. Chama no WhatsApp pra montar a sua data.</div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <h3>Heróis QG Teresópolis</h3>
+            <p style="margin:0;max-width:32em">Pizzaria temática de heróis em Araras, Teresópolis. Rodízio completo, buffet japonês, shows com personagens e espaço kids, todos os dias a partir das 18h30.</p>
+          </div>
+          <div>
+            <h3>Navegue</h3>
+            <a href="#rodizio">O Rodízio</a><br />
+            <a href="#experiencia">A Experiência</a><br />
+            <a href="#kids">Espaço Kids</a><br />
+            <a href="#reserva">Reserva</a>
+          </div>
+          <div>
+            <h3>Contato</h3>
+            <a href="https://wa.me/5521967230846" target="_blank" rel="noopener">WhatsApp da casa</a><br />
+            <a href="https://www.instagram.com/heroisteresopolis" target="_blank" rel="noopener">Instagram · @heroisteresopolis</a><br />
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Her%C3%B3is+QG+Teres%C3%B3polis+R.+Amazonas+72+Araras" target="_blank" rel="noopener">R. Amazonas, 72 · Araras</a>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span>© 2026 Heróis QG Teresópolis · A fome é o vilão, a pizza é a solução.</span>
+          <span><a href="credits.html">Créditos das ilustrações</a> · Modelo de site desenvolvido por <a href="https://brunosouza.dev.br" target="_blank" rel="noopener" style="display:inline;padding:0;min-height:0;color:var(--yellow)">brunosouza.dev.br</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <a class="float-wa" href="https://wa.me/5521967230846?text=Oi!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20o%20Her%C3%B3is%20QG%20Teres%C3%B3polis." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
+    </a>
+
+    <script src="script.js" defer></script>
+    <script src="booking.js" defer></script>
+  </body>
+</html>

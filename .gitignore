@@ -1,0 +1,11 @@
+node_modules/
+.vercel/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Earlier illustration retained locally; not used by the current site.
+assets/qg-heroes.png
+assets/qg-heroes.prompt.txt
